@@ -14,12 +14,12 @@ sum(1,2,3,6,-1)/5 =2.2
 sum(3,2,6,-1,4)/5 =2.8
 sum(2,6,-1,4,1)/5 =2.4
 --goes on
-So in sliding window reuse the sum. For example
-sum(1,2,3,6,-1)/5 =2.2
-Then for next cycle instead of calculating sum(3,2,6,-1,4)/5 =2.8, reuse previous sum(1,2,3,6,-1) - firstlement(1)
+So in sliding window reuse the sum. For example   
+sum(1,2,3,6,-1)/5 =2.2   
+Then for next cycle instead of calculating sum(3,2,6,-1,4)/5 =2.8, reuse previous sum(1,2,3,6,-1) - firstlement(1)  
 
 Algo:
-Have 2 variables windowStart=0, windowSum=0
+Have 2 variables windowStart=0, windowSum=0   
 Create result array of size K-1 to store intermediate results
 Start Loop from int windowend =0 ;windowEnd <array length
            widowSum+=arr[windowEnd]
