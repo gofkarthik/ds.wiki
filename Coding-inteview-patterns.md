@@ -29,8 +29,7 @@ Start Loop from int windowend =0 ;windowEnd <array length<br />
             } <br />
 <br />
 Algorithm complexity : runtime O(N) and space O(N) <br />
-
-<br /><br />
+<br />
 Proble 2 : Maximum Sum Subarray of Size K<br />
 Given an array of positive numbers and a positive number ‘k’, find the maximum sum of any contiguous subarray of size ‘k’.<br />
 Input: [2, 1, 5, 1, 3, 2], k=3 <br />
