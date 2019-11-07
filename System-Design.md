@@ -23,7 +23,9 @@ Load Balancing <br/>
 Monitoring <br/>
 Extended Requirements <br/>
 
-<p>
+<br/>
+<br/>
+
 Twitter
 
 ***
@@ -42,5 +44,5 @@ How many favorites <br/>
    Let say each user has 5 facorites <br/>
       totalusers * 5 => 200 million * 5 =>  1 billion favorites
    
-</p>
+<br/>
 
