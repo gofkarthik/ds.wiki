@@ -35,7 +35,9 @@ Given an array of positive numbers and a positive number ‘k’, find the maxim
 Input: [2, 1, 5, 1, 3, 2], k=3 <br />
 Output: 9<br />
 <br />
-Same approach of sliding window. Instead of storing result,keep the maximum result
+Same approach of sliding window. Instead of storing result,keep the maximum result <br/>
+Time O(N) and space O(1) <br/>
+
 
 
 
