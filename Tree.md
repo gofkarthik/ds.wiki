@@ -40,10 +40,12 @@ Inorder Traversal   <left,root,right><br/>
 Postorder Traversal  <left,right,root><br/>
 Print and traverse left subtree and right subtree
 
-Preorder Traversal<br/>       A <br/>
-                           B     C <br/>
-                        D     E <br/>
-                            F
+Preorder Traversal<br/>   
+A(B C) B(D E) E(F) <br/>
+ Print root A then go to left print root B and then go to left print root D. Now D has left null and right null ,which means go back to B and print E and F and finally C <br/>
+<br/>
+ A B D E F C
+
 NArray Tree
 ***
 What is NArray Tree  
