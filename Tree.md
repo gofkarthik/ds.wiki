@@ -2,16 +2,16 @@
 Tree . 
 Used to represent data in hierarchical form. Every node in tree has 2 components data and reference to its subcategory
 
-Tree terminologies   . &nbsp;
-Root - Node with no parent . 
-Edge - Link from parent to child . 
-Leaf - Node with no children . 
-Sibling - Children of same parent . 
-Ancestor - Parent Grand parent and so on
-Depth of node - Length of path from root to node
-Height of node - Length of path from that node to deepest node
-Height of tree - Same as height of root node . 
-Depth of node - Same as depth of root node . 
+Tree terminologies   <br/>
+Root - Node with no parent <br/>
+Edge - Link from parent to child <br/>
+Leaf - Node with no children <br/>
+Sibling - Children of same parent <br/>
+Ancestor - Parent Grand parent and so on <br/>
+Depth of node - Length of path from root to node <br/>
+Height of node - Length of path from that node to deepest node <br/>
+Height of tree - Same as height of root node <br/>
+Depth of node - Same as depth of root node <br/>
 
 Binary Tree/Binary Search Tree . 
 
