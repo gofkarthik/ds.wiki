@@ -80,12 +80,12 @@ While (q not empty) <br/>
  if(cur == null){if(!queue.isEmpty(){add null} , sout} <br/>
  else(add child) <br/>
  print(data)<br/>
+Same above can be used for sum and average ,use sum and count variables <br/>
 
 Level Order Traversal (reverse)
 ***
 
-<br/>
-Same above can be used for sum and average ,use sum and count variables <br/>
+
 
 NArray Tree
 ***
