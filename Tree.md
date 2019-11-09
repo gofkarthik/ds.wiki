@@ -51,7 +51,7 @@ For the same tree above Inorder will look like <br/>
 DBFEAC<br/>
 For the same tree above PostOrder will look like <br/>
 DFEBCA<br/>
-
+<br/>
 Traversals Algo
 ***
 Level Order Traversal
@@ -63,6 +63,7 @@ while queue not empty <br/>
   print tempnode <br/>
   put all its children to queue  (check null while putting elements)<br/>
 Runtime O(N) Space O(N) <br/>
+<br/>
 Level Order Traversal (line by line)
 ***
 Use cur as delimiter <br/>
@@ -82,6 +83,7 @@ While (q not empty) <br/>
  print(data)<br/>
 Same above can be used for sum and average ,use sum and count variables <br/>
 Runtime O(N) Space O(N) <br/>
+<br/>
 Level Order Traversal (reverse)
 ***
 Use same as level order traversal.create a stack and keep adding it. Important add right child in queue first then left child <br/>
@@ -89,6 +91,7 @@ Runtime O(N) Space O(N) <br/>
 Level Order Traversal (Sprial/ZigZag)
 ***
 Runtime O(N) Space O(N)+O(N)=O(N) <br/>
+<br/>
 NArray Tree
 ***
 What is NArray Tree  
