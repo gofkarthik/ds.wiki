@@ -65,6 +65,21 @@ while queue not empty <br/>
 
 Level Order Traversal (line by line)
 ***
+Use cur as delimiter <br/>
+Let say elements are 1 2 3 <br/>
+Pust to queue 1 and null to queue <br/>
+Enqueu cur = queue.poll (either 1 or null will come) <br/>
+if curr => 1  push its child <br/>
+if curr => null then add null and print new line <br/>
+print element <br/>
+Algo <br/>
+Create queue <br/>
+put root and add null to queue(this is delimiter) <br/>
+While (q not empty) <br/>
+ curr = queue.poll <br/>
+ if(cur == null){if(!queue.isEmpty(){add null , sout}} <br/>
+ else(add child) <br/>
+ print(data)<br/>
 
 NArray Tree
 ***
