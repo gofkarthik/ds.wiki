@@ -36,15 +36,28 @@ Level Order traversal <br/>
 Traverse nodes in level by level <br/>
 Depth first traversal <br/>
 Preorder Traversal  <root,left,right> <print/traverse/traverse> <br/>
-Inorder Traversal   <left,root,right><br/>
-Postorder Traversal  <left,right,root><br/>
-Print and traverse left subtree and right subtree
+Inorder Traversal   <left,root,right><br/><traverse/print/traverse> <br/>
+Postorder Traversal  <left,right,root><br/><traverse/traverse/print> <br/>
 
-Preorder Traversal<br/>   
+In above if you see we always print root<br/>
+
+Traversal trees with Example<br/>   
+***
+PreOrder<br/>
 A(B C) B(D E) E(F) <br/>
  Print root A then go to left print root B and then go to left print root D. Now D has left null and right null ,which means go back to B and print E and F and finally C <br/>
 <br/>
  A B D E F C
+Inorder<br/> 
+For the same tree above Inorder will look like <br/>
+DBFEAC
+Inorder<br/> 
+For the same tree above Inorder will look like <br/>
+DBFEAC
+Inorder<br/> 
+For the same tree above Inorder will look like <br/>
+DFEBCA
+
 
 NArray Tree
 ***
