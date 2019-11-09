@@ -32,12 +32,12 @@ Traversal of binary tree
 Two general types of traversal for a graph and tree is a special form of graph. <br/>
 
 Breadth first traversal <br/>
-Level Order traversal <br/>
+* Level Order traversal <br/>
 Traverse nodes in level by level <br/>
 Depth first traversal <br/>
-Preorder Traversal  <root,left,right> <print/traverse/traverse> <br/>
-Inorder Traversal   <left,root,right><br/><traverse/print/traverse> <br/>
-Postorder Traversal  <left,right,root><br/><traverse/traverse/print> <br/>
+* Preorder Traversal  <root,left,right> <print/traverse/traverse> <br/>
+* Inorder Traversal   <left,root,right><br/><traverse/print/traverse> <br/>
+* Postorder Traversal  <left,right,root><br/><traverse/traverse/print> <br/>
 
 In above if you see we always print root<br/>
 
