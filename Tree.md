@@ -52,6 +52,16 @@ DBFEAC<br/>
 For the same tree above PostOrder will look like <br/>
 DFEBCA<br/>
 
+Traversals Algo
+***
+Level Order Traversal
+***
+Create an empty queue <br/>
+tempNode = root <br/>
+while queue not empty <br/>
+  print tempnode <br/>
+  put all its children to queue  <br/>
+  tempnode=deque frist element (poll) <br/>
 
 NArray Tree
 ***
