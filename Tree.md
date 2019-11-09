@@ -3,6 +3,9 @@ Tree .
 Not a linear data-structure like Arrays or Linked list. Used to represent data in hierarchical form. Every node in tree has 2 components data and reference to its subcategory
 
 Tree terminologies   <br/>
+
+***
+
 Root - Node with no parent <br/>
 Edge - Link from parent to child <br/>
 Leaf - Node with no children <br/>
@@ -14,6 +17,8 @@ Height of tree - Same as height of root node <br/>
 Depth of node - Same as depth of root node <br/>
 
 Binary Tree/Binary Search Tree <br/>
+***
+
 A tree is called binary tree if each node has zero or one or two child <br/>
 
 Types of binary tree <br/>
@@ -35,9 +40,10 @@ Inorder Traversal   <left,root,right><br/>
 Postorder Traversal  <left,right,root><br/>
 Print and traverse left subtree and right subtree
 
-Preorder Traversal<br/> 
-                           A
-
+Preorder Traversal<br/>       A
+                           B     C
+                        D     E
+                            F
 NArray Tree
 ***
 What is NArray Tree  
