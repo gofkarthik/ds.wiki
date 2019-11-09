@@ -91,6 +91,10 @@ Runtime O(N) Space O(N) <br/>
 Level Order Traversal (Sprial/ZigZag)
 ***
 Runtime O(N) Space O(N)+O(N)=O(N) <br/>
+Use 2 stacks .<br/>
+if tree is 1 2 3...  to print in 123 <br/>
+then run loop until 2 stacks is empty <br/>
+put root in stack1 and left child in stack2 and do the same reverse <br/>
 <br/>
 NArray Tree
 ***
