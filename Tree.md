@@ -1,6 +1,6 @@
 # All about tree data structures  
 Tree . 
-Used to represent data in hierarchical form. Every node in tree has 2 components data and reference to its subcategory
+Not a linear data-structure like Arrays or Linked list. Used to represent data in hierarchical form. Every node in tree has 2 components data and reference to its subcategory
 
 Tree terminologies   <br/>
 Root - Node with no parent <br/>
@@ -24,14 +24,19 @@ Complete binary tree : All levels are completely filled except the lasst level a
 
 Traversal of binary tree
 ***
+Two general types of traversal for a graph and tree is a special form of graph. <br/>
 
-Inorder Traversal  
+Breadth first traversal <br/>
+Level Order traversal <br/>
+Traverse nodes in level by level <br/>
+Depth first traversal <br/>
+Preorder Traversal  <root,left,right> <print/traverse/traverse> <br/>
+Inorder Traversal   <left,root,right><br/>
+Postorder Traversal  <left,right,root><br/>
+Print and traverse left subtree and right subtree
 
-Preorder Traversal . 
-
-Postorder Traversal . 
-
-Levelorder Traversal . 
+Preorder Traversal<br/> 
+                           A
 
 NArray Tree
 ***
