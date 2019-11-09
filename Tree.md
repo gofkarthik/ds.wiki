@@ -40,9 +40,9 @@ Inorder Traversal   <left,root,right><br/>
 Postorder Traversal  <left,right,root><br/>
 Print and traverse left subtree and right subtree
 
-Preorder Traversal<br/>       A
-                           B     C
-                        D     E
+Preorder Traversal<br/>       A <br/>
+                           B     C <br/>
+                        D     E <br/>
                             F
 NArray Tree
 ***
