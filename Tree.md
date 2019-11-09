@@ -59,9 +59,12 @@ Level Order Traversal
 Create an empty queue <br/>
 tempNode = root <br/>
 while queue not empty <br/>
-  print tempnode <br/>
-  put all its children to queue  <br/>
   tempnode=deque frist element (poll) <br/>
+  print tempnode <br/>
+  put all its children to queue  (check null while putting elements)<br/>
+
+Level Order Traversal (line by line)
+***
 
 NArray Tree
 ***
