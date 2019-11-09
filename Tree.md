@@ -2,7 +2,7 @@
 Tree . 
 Used to represent data in hierarchical form. Every node in tree has 2 components data and reference to its subcategory
 
-Tree terminologies . 
+Tree terminologies   . &nbsp;
 Root - Node with no parent . 
 Edge - Link from parent to child . 
 Leaf - Node with no children . 
