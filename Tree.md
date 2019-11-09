@@ -84,7 +84,7 @@ Same above can be used for sum and average ,use sum and count variables <br/>
 
 Level Order Traversal (reverse)
 ***
-
+Use same as level order traversal.create a stack and keep adding it. Important add right child in queue first then left child <br/>
 
 
 NArray Tree
