@@ -13,7 +13,13 @@ Height of node - Length of path from that node to deepest node <br/>
 Height of tree - Same as height of root node <br/>
 Depth of node - Same as depth of root node <br/>
 
-Binary Tree/Binary Search Tree . 
+Binary Tree/Binary Search Tree <br/>
+A tree is called binary tree if each node has zero or one or two child <br/>
+
+Types of binary tree <br/>
+Strict binary tree : Each node has either 2 children or none <br/>
+Full Binary tree : Each non leaf node has 2 children and  leaf nodes are at same level .Means in the end the leaf nodes will look balanced<br/>
+Complete binary tree : All levels are completely filled except the lasst level and last level has all keys has left as possible <br/> 
 
 Inorder Traversal . 
 
