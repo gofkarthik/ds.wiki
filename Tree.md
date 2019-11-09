@@ -62,7 +62,7 @@ while queue not empty <br/>
   tempnode=deque frist element (poll) <br/>
   print tempnode <br/>
   put all its children to queue  (check null while putting elements)<br/>
-
+Runtime O(N) Space O(N) <br/>
 Level Order Traversal (line by line)
 ***
 Use cur as delimiter <br/>
@@ -81,12 +81,14 @@ While (q not empty) <br/>
  else(add child) <br/>
  print(data)<br/>
 Same above can be used for sum and average ,use sum and count variables <br/>
-
+Runtime O(N) Space O(N) <br/>
 Level Order Traversal (reverse)
 ***
 Use same as level order traversal.create a stack and keep adding it. Important add right child in queue first then left child <br/>
-
-
+Runtime O(N) Space O(N) <br/>
+Level Order Traversal (Sprial/ZigZag)
+***
+Runtime O(N) Space O(N)+O(N)=O(N) <br/>
 NArray Tree
 ***
 What is NArray Tree  
