@@ -46,12 +46,11 @@ Traversal trees with Example<br/>
 A(B C) B(D E) E(F) <br/>
 Preorder<br/> 
 Print root A then go to left print root B and then go to left print root D. Now D has left null and right null ,which means go back to B and print E and F and finally C <br/>
-<br/>
- A B D E F C
+A B D E F C<br/>
 For the same tree above Inorder will look like <br/>
-DBFEAC
+DBFEAC<br/>
 For the same tree above PostOrder will look like <br/>
-DFEBCA
+DFEBCA<br/>
 
 
 NArray Tree
