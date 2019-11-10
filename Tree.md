@@ -96,6 +96,39 @@ if tree is 1 2 3...  to print in 123 <br/>
 then run loop until 2 stacks is empty <br/>
 put root in stack1 and left child in stack2 and do the same reverse <br/>
 <br/>
+<br/>
+Iterative traversal Inorder/PreOrder/PostOrder
+***
+
+Pre Order
+***
+Use a single stack <br/>
+run until stack! empty <br/>
+pop from stack and print <br/>
+push right child to stack <br/>
+push left child to stack <br/>
+
+In Order
+***
+Use a single stack<br/>
+Point cur = root <br/>
+run until stack! empty or cur != null <br/>
+ run inner while loop until cur!= null {stack.push(cur);cur=cur.left}<br/>
+ curr=s.pop<br/>
+ sout(cur.data+"")<br/>
+ cur=cur.right<br/>
+
+Post Order
+***
+Use 2 stack method <br/>
+Create 2 stack<br/>
+Push 1 to first stack<br/>
+Run until stack1 is not empty <br/>
+pop from stack and push to sec<br/>
+pus sec left and right child to stack <br/>
+Once done print contexts of stack2 <br/>
+
+
 NArray Tree
 ***
 What is NArray Tree  
