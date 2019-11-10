@@ -120,6 +120,7 @@ run until stack! empty or cur != null <br/>
 <br/>
 Post Order
 ***
+Typical level order traversal.. use stack instead of queue..while printing push it to another queue<br/>
 Use 2 stack method <br/>
 Create 2 stack<br/>
 Push 1 to first stack<br/>
