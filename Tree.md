@@ -84,6 +84,7 @@ While (q not empty) <br/>
 Same above can be used for sum and average ,use sum and count variables <br/>
 Runtime O(N) Space O(N) <br/>
 <br/>
+
 Level Order Traversal (reverse)
 ***
 Use same as level order traversal.create a stack and keep adding it. Important add right child in queue first then left child <br/>
@@ -99,7 +100,6 @@ put root in stack1 and left child in stack2 and do the same reverse <br/>
 <br/>
 Iterative traversal Inorder/PreOrder/PostOrder
 ***
-
 Pre Order
 ***
 Use a single stack <br/>
@@ -107,7 +107,7 @@ run until stack! empty <br/>
 pop from stack and print <br/>
 push right child to stack <br/>
 push left child to stack <br/>
-
+<br/>
 In Order
 ***
 Use a single stack<br/>
@@ -117,7 +117,7 @@ run until stack! empty or cur != null <br/>
  curr=s.pop<br/>
  sout(cur.data+"")<br/>
  cur=cur.right<br/>
-
+<br/>
 Post Order
 ***
 Use 2 stack method <br/>
